@@ -13,7 +13,19 @@ summary: Der Cloud Tiering-Service von NetApp erweitert Ihr Rechenzentrum auf di
 :imagesdir: ./media/
 
 
-[role="lead"]
+[NOTE]
+====
+NetApp Cloud Tiering ist ab dem 26. April 2026 nicht mehr zum Kauf oder zur Lizenzverlängerung verfügbar.
+
+Bestehende Kunden können NetApp Cloud Tiering weiterhin nutzen und Support dafür erhalten, bis ihr Abonnement oder Lizenzvertrag abläuft. Nach Ablauf des Abonnements haben Kunden keinen Zugriff mehr auf die Funktionen oder den Support von NetApp Cloud Tiering.
+
+NetApp empfiehlt Kunden, gemeinsam mit ihrem NetApp-Ansprechpartner ihre bestehenden Tiering-Lizenzen auf ONTAP FabricPool-Lizenzen umzustellen, die die Funktionalität für Data Tiering in ONTAP bereitstellen. Siehe link:https://docs.netapp.com/us-en/ontap/fabricpool/install-license-aws-azure-ibm-task.html["Installieren einer FabricPool-Lizenz auf einem ONTAP Cluster"] für weitere Informationen zur Einrichtung von Data Tiering in ONTAP mit FabricPool.
+
+* link:https://go.digital.netapp.com/rs/683-HWH-936/images/Cloud-Tiering-EOA-Notice2.pdf?version=0&mkt_tok=NjgzLUhXSC05MzYAAAGgvTOT_9L2PauNXYE0fOs0RIz8KK2q5Jb6sg8Yv-97NNJ53ceAab9UAqpKOrAvByxsOWqhIQHNCHgFfM0q3TI["NetApp Cloud Tiering End-of-Availability-Benachrichtigung"]
+* link:https://go.digital.netapp.com/rs/683-HWH-936/images/Cloud-Tiering-EOA-FAQ-v3.pdf?version=0&mkt_tok=NjgzLUhXSC05MzYAAAGgvTOT_rplJe_ZtlY4PQAQRQlewsDa0W4JR55muT0KCThR46zI7-uOhIYfVsxODDKFrnYYvy5uZzvhEKHOwBI["NetApp Cloud Tiering FAQ zum Ende der Verfügbarkeit"]
+
+
+====
 NetApp Cloud Tiering erweitert Ihr Rechenzentrum in die Cloud, indem inaktive Daten automatisch von lokalen ONTAP Clustern in den Objektspeicher verschoben werden.  Dadurch wird wertvoller Speicherplatz im Cluster für mehr Workloads freigegeben, ohne dass Änderungen an der Anwendungsschicht vorgenommen werden müssen.  Cloud Tiering kann die Kosten in Ihrem Rechenzentrum senken und ermöglicht Ihnen den Wechsel von einem CAPEX-Modell zu einem OPEX-Modell.
 
 Cloud Tiering nutzt die Funktionen von _FabricPool_.  FabricPool ist eine NetApp Data Fabric-Technologie, die eine automatisierte Datenschichtung auf kostengünstigen Objektspeicher ermöglicht.  Aktive (heiße) Daten verbleiben auf der lokalen Ebene ( ONTAP -Aggregate vor Ort), während inaktive (kalte) Daten in die Cloud-Ebene verschoben werden – und das alles unter Beibehaltung der ONTAP Dateneffizienz.
@@ -70,7 +82,7 @@ Sie können inaktive Daten von einem lokalen ONTAP -System auf die folgenden Obj
 * S3-kompatibler Objektspeicher (z. B. MinIO)
 
 
-Cloud-Tiering-Lizenzen können auch mit Ihren Clustern geteilt werden, die Daten in IBM Cloud Object Storage einstufen. Die FabricPool -Konfiguration muss mit System Manager oder der ONTAP CLI eingerichtet werden, aberlink:task-licensing-cloud-tiering.html#apply-cloud-tiering-licenses-to-clusters-in-special-configurations["Die Lizenzierung für diese Art von Konfiguration erfolgt mithilfe von Cloud Tiering."]
+Cloud-Tiering-Lizenzen können auch mit Ihren Clustern geteilt werden, die Daten in IBM Cloud Object Storage auslagern. Die FabricPool-Konfiguration muss über den System Manager oder die ONTAP CLI eingerichtet werden, aber link:task-licensing-cloud-tiering.html["Die Lizenzierung für diese Art von Konfiguration erfolgt mithilfe von Cloud Tiering."]
 
 
 NOTE: Sie können Daten von NAS-Volumes in die öffentliche Cloud oder in private Clouds wie StorageGRID verschieben.  Wenn Sie Daten stufen, auf die über SAN-Protokolle zugegriffen wird, empfiehlt NetApp aus Konnektivitätsgründen die Verwendung privater Clouds.
@@ -131,7 +143,7 @@ Wenn Sie beispielsweise über eine 10-TB-Lizenz verfügen, wird die gesamte Kapa
 
 Während Ihrer kostenlosen Testphase oder wenn Sie Ihre Cloud Tiering BYOL-Lizenz nicht überschritten haben, werden Ihnen keine Kosten für Ihr Pay-as-you-go-Abonnement in Rechnung gestellt.
 
-link:task-licensing-cloud-tiering.html#use-a-cloud-tiering-paygo-subscription["Erfahren Sie, wie Sie ein Pay-as-you-go-Abonnement einrichten"].
+link:task-licensing-cloud-tiering.html["Erfahren Sie, wie Sie ein Pay-as-you-go-Abonnement einrichten"].
 
 
 
@@ -139,7 +151,7 @@ link:task-licensing-cloud-tiering.html#use-a-cloud-tiering-paygo-subscription["E
 
 Cloud Tiering bietet einen Jahresvertrag für die Auslagerung inaktiver Daten auf Amazon S3 oder Azure.  Es ist mit einer Laufzeit von 1, 2 oder 3 Jahren erhältlich.
 
-Jahresverträge werden derzeit beim Tiering auf Google Cloud nicht unterstützt.
+Beim Tiering zu Google Cloud werden derzeit keine Jahresverträge unterstützt.
 
 
 
@@ -147,12 +159,12 @@ Jahresverträge werden derzeit beim Tiering auf Google Cloud nicht unterstützt.
 
 Bringen Sie Ihre eigene Lizenz mit, indem Sie eine *Cloud Tiering*-Lizenz von NetApp erwerben (früher als „Cloud Tiering“-Lizenz bekannt).  Sie können Lizenzen mit einer Laufzeit von 1, 2 oder 3 Jahren erwerben und eine beliebige abgestufte Kapazität angeben (beginnend bei mindestens 10 TiB).  Bei der BYOL Cloud Tiering-Lizenz handelt es sich um eine Floating-Lizenz, die Sie für mehrere lokale ONTAP Cluster verwenden können.  Die gesamte Tiering-Kapazität, die Sie in Ihrer Cloud Tiering-Lizenz definieren, kann von allen Ihren lokalen Clustern verwendet werden.
 
-Nachdem Sie eine Cloud Tiering-Lizenz erworben haben, müssen Sie die Lizenz zur NetApp Console hinzufügen. link:task-licensing-cloud-tiering.html#use-a-cloud-tiering-byol-license["Erfahren Sie, wie Sie eine Cloud Tiering BYOL-Lizenz verwenden"].
+Nach dem Kauf einer Cloud Tiering-Lizenz müssen Sie die Lizenz zur NetApp Console hinzufügen. link:task-licensing-cloud-tiering.html["Erfahren Sie, wie Sie eine Cloud Tiering BYOL-Lizenz verwenden"].
 
 Wie oben erwähnt, empfehlen wir Ihnen, ein Pay-as-you-go-Abonnement einzurichten, auch wenn Sie eine BYOL-Lizenz erworben haben.
 
 
-NOTE: Ab August 2021 wurde die alte * FabricPool*-Lizenz durch die *Cloud Tiering*-Lizenz ersetzt. link:task-licensing-cloud-tiering.html#cloud-tiering-byol-licensing-starting-in-2021["Lesen Sie mehr darüber, wie sich die Cloud Tiering-Lizenz von der FabricPool -Lizenz unterscheidet"].
+NOTE: Ab August 2021 wurde die alte *FabricPool*-Lizenz durch die *Cloud Tiering*-Lizenz ersetzt. link:task-licensing-cloud-tiering.html["Lesen Sie mehr darüber, wie sich die Cloud Tiering-Lizenz von der FabricPool -Lizenz unterscheidet"].
 
 
 

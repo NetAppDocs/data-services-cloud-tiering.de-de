@@ -33,9 +33,6 @@ Wählen Sie, ob Sie Ihren lokalen ONTAP -Cluster direkt über das öffentliche I
 [role="quick-margin-para"]
 Wenn Sie den Konsolenagenten bereits in Ihrem AWS VPC oder vor Ort bereitgestellt haben, sind Sie startklar.  Wenn nicht, müssen Sie den Agenten erstellen, um ONTAP -Daten in den AWS S3-Speicher zu verschieben.  Sie müssen auch die Netzwerkeinstellungen für den Agenten anpassen, damit er eine Verbindung zu AWS S3 herstellen kann.
 
-[role="quick-margin-para"]
-<<Prepare your agent,Erfahren Sie, wie Sie einen Agenten erstellen und die erforderlichen Netzwerkeinstellungen definieren.>>
-
 .image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-3.png["Drei"]Vorbereiten Ihres lokalen ONTAP Clusters
 [role="quick-margin-para"]
 Ermitteln Sie Ihren ONTAP Cluster in der NetApp Console, überprüfen Sie, ob der Cluster die Mindestanforderungen erfüllt, und passen Sie die Netzwerkeinstellungen an, damit der Cluster eine Verbindung zu AWS S3 herstellen kann.
