@@ -18,6 +18,7 @@ Geben Sie Speicherplatz auf Ihren lokalen ONTAP Clustern frei, indem Sie inaktiv
 
 
 
+[[quick-start]]
 == Schnellstart
 
 Beginnen Sie schnell, indem Sie diese Schritte befolgen, oder scrollen Sie nach unten zu den restlichen Abschnitten, um alle Einzelheiten zu erfahren.
@@ -48,6 +49,7 @@ Nach Ablauf Ihrer kostenlosen Testversion bezahlen Sie für Cloud Tiering über 
 
 
 
+[[requirements]]
 == Anforderungen
 
 Überprüfen Sie die Unterstützung für Ihren ONTAP Cluster, richten Sie Ihr Netzwerk ein und bereiten Sie Ihren Objektspeicher vor.
@@ -61,6 +63,8 @@ NOTE: Die Kommunikation zwischen dem Agenten und Google Cloud Storage dient nur 
 
 
 
+[[prepare-your-ontap-clusters]]
+[[preparing-your-ontap-clusters]]
 === Bereiten Sie Ihre ONTAP -Cluster vor
 
 Ihre ONTAP Cluster müssen die folgenden Anforderungen erfüllen, wenn Sie Daten in Google Cloud Storage einstufen.
@@ -103,6 +107,7 @@ NOTE: Cloud Tiering unterstützt FlexGroup -Volumes.  Die Einrichtung funktionie
 
 
 
+[[discover-an-ontap-cluster]]
 === Entdecken Sie einen ONTAP -Cluster
 
 Sie müssen Ihr lokales ONTAP -System zur NetApp Console hinzufügen, bevor Sie mit dem Tiering kalter Daten beginnen können.
@@ -111,6 +116,7 @@ https://docs.netapp.com/us-en/bluexp-ontap-onprem/task-discovering-ontap.html["E
 
 
 
+[[create-or-switch-console-agents]]
 === Erstellen oder Wechseln von Konsolenagenten
 
 Zum Tiering von Daten in der Cloud ist ein Konsolenagent erforderlich.  Beim Tiering von Daten in Google Cloud Storage muss ein Agent in einer Google Cloud Platform VPC verfügbar sein.  Sie müssen entweder einen neuen Agenten erstellen oder sicherstellen, dass sich der aktuell ausgewählte Agent in Google Cloud befindet.
@@ -121,6 +127,7 @@ Zum Tiering von Daten in der Cloud ist ein Konsolenagent erforderlich.  Beim Tie
 
 
 
+[[prepare-networking-for-the-console-agent]]
 === Vorbereiten des Netzwerks für den Konsolenagenten
 
 Stellen Sie sicher, dass der Konsolenagent über die erforderlichen Netzwerkverbindungen verfügt.
@@ -140,6 +147,8 @@ https://cloud.google.com/vpc/docs/configure-private-google-access["Privater Goog
 
 
 
+[[prepare-google-cloud-storage]]
+[[preparing-google-cloud-storage]]
 === Google Cloud Storage vorbereiten
 
 Wenn Sie Tiering einrichten, müssen Sie Speicherzugriffsschlüssel für ein Dienstkonto angeben, das über Speicheradministratorberechtigungen verfügt.  Ein Dienstkonto ermöglicht Cloud Tiering die Authentifizierung und den Zugriff auf Cloud Storage-Buckets, die für das Data Tiering verwendet werden.  Die Schlüssel werden benötigt, damit Google Cloud Storage weiß, wer die Anfrage stellt.
@@ -164,6 +173,7 @@ Sie müssen die Schlüssel später eingeben, wenn Sie Cloud Tiering einrichten.
 
 
 
+[[tier-inactive-data-from-your-first-cluster-to-google-cloud-storage]]
 == Inaktive Daten aus Ihrem ersten Cluster in Google Cloud Storage einordnen
 
 Nachdem Sie Ihre Google Cloud-Umgebung vorbereitet haben, beginnen Sie mit der Tiering-Verteilung inaktiver Daten aus Ihrem ersten Cluster.

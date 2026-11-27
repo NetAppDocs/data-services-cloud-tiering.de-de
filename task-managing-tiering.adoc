@@ -18,6 +18,8 @@ Nachdem Sie nun das Daten-Tiering von Ihren lokalen ONTAP Clustern eingerichtet 
 
 
 
+[[review-tiering-info-for-a-cluster]]
+[[reviewing-tiering-info-for-a-cluster]]
 == Überprüfen der Tiering-Informationen für einen Cluster
 
 Überprüfen Sie die Daten in der Cloud-Ebene, auf Festplatten oder die Menge an Hot- und Cold-Data auf den Festplatten des Clusters.  Oder Sie möchten möglicherweise die Menge der heißen und kalten Daten auf den Festplatten des Clusters sehen.  Cloud Tiering stellt diese Informationen für jeden Cluster bereit.
@@ -45,6 +47,8 @@ image:screenshot_tiering_aiq_fabricpool_info.png["Ein Screenshot, der FabricPool
 
 
 
+[[tier-data-from-additional-volumes]]
+[[tiering-data-from-additional-volumes]]
 == Tierdaten aus zusätzlichen Volumes
 
 Richten Sie jederzeit Daten-Tiering für zusätzliche Volumes ein – beispielsweise nach der Erstellung eines neuen Volumes.
@@ -82,6 +86,8 @@ ONTAP beginnt mit der Tiering-Verteilung der Daten der ausgewählten Volumes in 
 
 
 
+[[change-a-volumes-tiering-policy]]
+[[changing-a-volumes-tiering-policy]]
 == Ändern der Tiering-Richtlinie eines Volumes
 
 Durch das Ändern der Tiering-Richtlinie für ein Volume wird die Art und Weise geändert, wie ONTAP kalte Daten in den Objektspeicher einordnet.  Die Änderung beginnt ab dem Zeitpunkt, an dem Sie die Richtlinie ändern.  Es ändert nur das nachfolgende Tiering-Verhalten für das Volume – es verschiebt die Daten nicht rückwirkend in die Cloud-Ebene.
@@ -106,6 +112,8 @@ ONTAP ändert die Tiering-Richtlinie und beginnt mit dem Tiering der Daten basie
 
 
 
+[[change-the-network-bandwidth-available-to-upload-inactive-data-to-object-storage]]
+[[changing-the-network-bandwidth-available-to-upload-inactive-data-to-object-storage]]
 == Ändern Sie die zum Hochladen inaktiver Daten in den Objektspeicher verfügbare Netzwerkbandbreite
 
 Wenn Sie Cloud Tiering für einen Cluster aktivieren, kann ONTAP standardmäßig eine unbegrenzte Bandbreite verwenden, um die inaktiven Daten von Volumes im System in den Objektspeicher zu übertragen.  Wenn sich die Datenverkehrsstaffelung auf die Arbeitslast der Benutzer auswirkt, drosseln Sie die während der Übertragung verwendete Netzwerkbandbreite.  Als maximale Übertragungsrate können Sie einen Wert zwischen 1 und 10.000 Mbit/s wählen.
@@ -125,6 +133,7 @@ Diese Einstellung hat keinen Einfluss auf die Bandbreite, die anderen Clustern z
 
 
 
+[[download-a-tiering-report-for-your-volumes]]
 == Laden Sie einen Tiering-Bericht für Ihre Volumes herunter
 
 Laden Sie einen Bericht der Seite „Tier Volumes“ herunter, damit Sie den Tiering-Status aller Volumes auf den von Ihnen verwalteten Clustern überprüfen können.  Wählen Sie einfach dieimage:button_download.png["Download"] Taste.  Cloud Tiering generiert eine CSV-Datei, die Sie überprüfen und bei Bedarf an andere Gruppen senden können.  Die CSV-Datei enthält bis zu 10.000 Datenzeilen.
@@ -133,6 +142,8 @@ image:screenshot_tiering_report_download.png["Ein Screenshot, der zeigt, wie Sie
 
 
 
+[[migrate-data-from-the-cloud-tier-back-to-the-performance-tier]]
+[[migrating-data-from-the-cloud-tier-back-to-the-performance-tier]]
 == Migrieren Sie Daten von der Cloud-Ebene zurück zur Leistungsebene
 
 Auf gestufte Daten, auf die aus der Cloud zugegriffen wird, kann „erneut aufgewärmt“ und zurück in die Leistungsstufe verschoben werden.  Wenn Sie jedoch proaktiv Daten von der Cloud-Ebene auf die Leistungsebene hochstufen möchten, können Sie dies im Dialogfeld „Tiering-Richtlinie“ tun.  Diese Funktion ist bei Verwendung von ONTAP 9.8 und höher verfügbar.
@@ -170,6 +181,8 @@ Die Tiering-Richtlinie wird geändert und die gestaffelten Daten werden zurück 
 
 
 
+[[manage-tiering-settings-on-aggregates]]
+[[managing-tiering-settings-on-aggregates]]
 == Verwalten von Tiering-Einstellungen für Aggregate
 
 Jedes Aggregat in Ihren lokalen ONTAP -Systemen verfügt über zwei Einstellungen, die Sie anpassen können: den Schwellenwert für die Tiering-Füllung und ob die Berichterstattung über inaktive Daten aktiviert ist.
@@ -207,6 +220,7 @@ image:screenshot_tiering_modify_aggregate.png["Ein Screenshot, der einen Schiebe
 
 
 
+[[fix-operational-health]]
 == Beheben Sie den Betriebszustand
 
 Wenn Fehler auftreten, zeigt Cloud Tiering auf dem Cluster-Dashboard den Betriebszustandsstatus „Fehlgeschlagen“ an.  Der Zustand spiegelt den Status des ONTAP -Systems und der NetApp Console wider.
@@ -224,6 +238,8 @@ Wenn Fehler auftreten, zeigt Cloud Tiering auf dem Cluster-Dashboard den Betrieb
 
 
 
+[[discover-additional-clusters-from-cloud-tiering]]
+[[discovering-additional-clusters-from-cloud-tiering]]
 == Entdecken Sie zusätzliche Cluster von Cloud Tiering
 
 Sie können Ihre unentdeckten lokalen ONTAP Cluster von der Seite „Tiering _Cluster_“ zur Konsole hinzufügen, damit Sie das Tiering für den Cluster aktivieren können.
@@ -260,6 +276,7 @@ Sie können den Tiering-Dienst oder andere Dienste für diesen Cluster im rechte
 
 
 
+[[search-for-a-cluster-across-all-console-agents]]
 == Suchen Sie über alle Konsolenagenten nach einem Cluster
 
 Wenn Sie mehrere Agenten verwenden, um den gesamten Speicher in Ihrer Umgebung zu verwalten, befinden sich einige Cluster, auf denen Sie Tiering implementieren möchten, möglicherweise in einem anderen Agenten.  Wenn Sie nicht sicher sind, welcher Agent einen bestimmten Cluster verwaltet, können Sie mithilfe von Cloud Tiering über alle Agenten hinweg suchen.

@@ -27,6 +27,7 @@ NetApp leistet keinen Support und haftet nicht für Probleme, die durch Object S
 ====
 
 
+[[quick-start]]
 == Schnellstart
 
 Beginnen Sie schnell, indem Sie diese Schritte befolgen, oder scrollen Sie nach unten zu den restlichen Abschnitten, um alle Einzelheiten zu erfahren.
@@ -57,6 +58,7 @@ Bezahlen Sie für Cloud Tiering über ein Pay-as-you-go-Abonnement Ihres Cloud-A
 
 
 
+[[requirements]]
 == Anforderungen
 
 Überprüfen Sie die Unterstützung für Ihren ONTAP Cluster, richten Sie Ihr Netzwerk ein und bereiten Sie Ihren Objektspeicher vor.
@@ -70,6 +72,8 @@ NOTE: Die Kommunikation zwischen dem Agenten und dem S3-kompatiblen Objektspeich
 
 
 
+[[prepare-your-ontap-clusters]]
+[[preparing-your-ontap-clusters]]
 === Bereiten Sie Ihre ONTAP -Cluster vor
 
 Ihre Quell- ONTAP Cluster müssen die folgenden Anforderungen erfüllen, wenn Sie Daten in einen S3-kompatiblen Objektspeicher verschieben.
@@ -102,6 +106,7 @@ TIP: Cloud Tiering unterstützt sowohl FlexVol als auch FlexGroup -Volumes.
 
 
 
+[[discover-an-ontap-cluster]]
 === Entdecken Sie einen ONTAP -Cluster
 
 Sie müssen Ihr lokales ONTAP -System zur Konsole hinzufügen, bevor Sie mit der Einstufung kalter Daten beginnen können.
@@ -110,6 +115,7 @@ https://docs.netapp.com/us-en/bluexp-ontap-onprem/task-discovering-ontap.html["E
 
 
 
+[[prepare-s3-compatible-object-storage]]
 === S3-kompatiblen Objektspeicher vorbereiten
 
 S3-kompatibler Objektspeicher muss die folgenden Anforderungen erfüllen.
@@ -134,6 +140,7 @@ Diese Zugriffsschlüssel müssen einem Benutzer zugeordnet sein, der über die f
 
 
 
+[[create-or-switch-agents]]
 === Agenten erstellen oder wechseln
 
 Zum Tiering von Daten in der Cloud ist ein Konsolenagent erforderlich.  Beim Tiering von Daten in einen S3-kompatiblen Objektspeicher muss bei Ihnen vor Ort ein Agent verfügbar sein.  Sie müssen entweder einen neuen Agenten installieren oder sicherstellen, dass der aktuell ausgewählte Agent vor Ort vorhanden ist.
@@ -145,6 +152,7 @@ Zum Tiering von Daten in der Cloud ist ein Konsolenagent erforderlich.  Beim Tie
 
 
 
+[[prepare-networking-for-the-console-agent]]
 === Vorbereiten des Netzwerks für den Konsolenagenten
 
 Stellen Sie sicher, dass der Agent über die erforderlichen Netzwerkverbindungen verfügt.
@@ -161,6 +169,7 @@ Stellen Sie sicher, dass der Agent über die erforderlichen Netzwerkverbindungen
 
 
 
+[[tiering-inactive-data-from-your-first-cluster-to-s3-compatible-object-storage]]
 == Tiering inaktiver Daten von Ihrem ersten Cluster in einen S3-kompatiblen Objektspeicher
 
 Nachdem Sie Ihre Umgebung vorbereitet haben, beginnen Sie mit der Tiering-Verteilung inaktiver Daten aus Ihrem ersten Cluster.

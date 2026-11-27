@@ -18,6 +18,7 @@ NetApp Cloud Tiering unterstützt zwei Zugriffsebenen und die meisten Regionen.
 
 
 
+[[supported-azure-blob-access-tiers]]
 == Unterstützte Azure Blob-Zugriffsebenen
 
 Wenn Sie das Daten-Tiering von Ihren lokalen ONTAP -Systemen zu Azure einrichten, verwendet Cloud Tiering automatisch die _Hot_-Zugriffsebene für Ihre inaktiven Daten.  Cloud Tiering kann eine Lebenszyklusregel anwenden, sodass die Daten nach einer bestimmten Anzahl von Tagen von der Zugriffsebene „Hot“ in die Zugriffsebene „Cool“ wechseln.
@@ -30,6 +31,7 @@ https://docs.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview["Info
 
 
 
+[[supported-azure-regions]]
 == Unterstützte Azure-Regionen
 
 Cloud Tiering wird in allen Azure-Regionen unterstützt, mit Ausnahme von China, wo Microsoft Azure von 21Vianet betrieben wird.

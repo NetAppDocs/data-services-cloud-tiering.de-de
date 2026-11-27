@@ -38,6 +38,7 @@ https://www.netapp.com/data-services/tiering/tco-calculator/["Verwenden Sie den 
 
 
 
+[[netapp-console]]
 == NetApp Console
 
 Auf NetApp Cloud Tiering kann über die NetApp Console zugegriffen werden.
@@ -50,6 +51,7 @@ Erfahren Sie mehr über die https://docs.netapp.com/us-en/bluexp-setup-admin/con
 
 
 
+[[features]]
 == Features
 
 Cloud Tiering bietet Automatisierung, Überwachung, Berichte und eine gemeinsame Verwaltungsschnittstelle:
@@ -71,6 +73,7 @@ TIP: Cloud Volumes ONTAP -Systeme sind von Cloud Tiering aus schreibgeschützt. 
 
 
 
+[[supported-object-storage-providers]]
 == Unterstützte Objektspeicheranbieter
 
 Sie können inaktive Daten von einem lokalen ONTAP -System auf die folgenden Objektspeicheranbieter auslagern:
@@ -89,6 +92,7 @@ NOTE: Sie können Daten von NAS-Volumes in die öffentliche Cloud oder in privat
 
 
 
+[[object-storage-tiers]]
 === Objektspeicherebenen
 
 ONTAP -Cluster können inaktive Daten in einem einzigen oder mehreren Objektspeichern auslagern.  Wenn Sie die Datenschichtung einrichten, haben Sie die Möglichkeit, einen neuen Bucket/Container hinzuzufügen oder einen vorhandenen Bucket/Container zusammen mit einer Speicherklasse oder Zugriffsschicht auszuwählen.
@@ -105,6 +109,7 @@ NOTE: Sie können keine Lebenszyklusregeln für Daten auswählen, die in Storage
 
 
 
+[[pricing-and-licenses]]
 == Preise und Lizenzen
 
 Bezahlen Sie für Cloud Tiering über ein Pay-as-you-go-Abonnement, ein Jahresabonnement, eine Bring-Your-Own NetApp -Tiering-Lizenz oder eine Kombination davon.  Wenn Sie keine Lizenz haben, steht Ihnen für Ihren ersten Cluster eine kostenlose 30-Tage-Testversion zur Verfügung.
@@ -117,6 +122,7 @@ Da Cloud Tiering die Speichereffizienz des Quellvolumes bewahrt, zahlen Sie dem 
 
 
 
+[[30-day-free-trial]]
 === 30 Tage kostenlos testen
 
 Wenn Sie keine Cloud Tiering-Lizenz haben, beginnt eine 30-tägige kostenlose Testversion des Tierings, wenn Sie das Tiering für Ihren ersten Cluster einrichten.  Nach Ablauf der 30-tägigen kostenlosen Testversion müssen Sie für die Staffelung über ein Pay-as-you-go-Abonnement, ein Jahresabonnement, eine BYOL-Lizenz oder eine Kombination davon bezahlen.
@@ -125,6 +131,7 @@ Wenn Ihre kostenlose Testversion endet und Sie kein Abonnement abgeschlossen ode
 
 
 
+[[pay-as-you-go-subscription]]
 === Pay-as-you-go-Abonnement
 
 Cloud Tiering bietet verbrauchsbasierte Lizenzierung in einem Pay-as-you-go-Modell.  Nachdem Sie das Abonnement über den Marktplatz Ihres Cloud-Anbieters abgeschlossen haben, zahlen Sie pro GB für gestaffelte Daten – es gibt keine Vorauszahlung.  Die Abrechnung erfolgt durch Ihren Cloud-Anbieter über Ihre monatliche Rechnung.
@@ -147,6 +154,7 @@ link:task-licensing-cloud-tiering.html["Erfahren Sie, wie Sie ein Pay-as-you-go-
 
 
 
+[[annual-contract]]
 === Jahresvertrag
 
 Cloud Tiering bietet einen Jahresvertrag für die Auslagerung inaktiver Daten auf Amazon S3 oder Azure.  Es ist mit einer Laufzeit von 1, 2 oder 3 Jahren erhältlich.
@@ -155,6 +163,7 @@ Beim Tiering zu Google Cloud werden derzeit keine Jahresverträge unterstützt.
 
 
 
+[[bring-your-own-license]]
 === Bringen Sie Ihre eigene Lizenz mit
 
 Bringen Sie Ihre eigene Lizenz mit, indem Sie eine *Cloud Tiering*-Lizenz von NetApp erwerben (früher als „Cloud Tiering“-Lizenz bekannt).  Sie können Lizenzen mit einer Laufzeit von 1, 2 oder 3 Jahren erwerben und eine beliebige abgestufte Kapazität angeben (beginnend bei mindestens 10 TiB).  Bei der BYOL Cloud Tiering-Lizenz handelt es sich um eine Floating-Lizenz, die Sie für mehrere lokale ONTAP Cluster verwenden können.  Die gesamte Tiering-Kapazität, die Sie in Ihrer Cloud Tiering-Lizenz definieren, kann von allen Ihren lokalen Clustern verwendet werden.
@@ -168,6 +177,7 @@ NOTE: Ab August 2021 wurde die alte *FabricPool*-Lizenz durch die *Cloud Tiering
 
 
 
+[[how-cloud-tiering-works]]
 == So funktioniert Cloud Tiering
 
 Cloud Tiering ist ein von NetApp verwalteter Dienst, der die FabricPool -Technologie nutzt, um inaktive (kalte) Daten automatisch von Ihren lokalen ONTAP Clustern in den Objektspeicher in Ihrer öffentlichen oder privaten Cloud zu verschieben.  Verbindungen zu ONTAP erfolgen über einen Konsolenagenten.
@@ -188,6 +198,7 @@ Im Großen und Ganzen funktioniert Cloud Tiering folgendermaßen:
 
 
 
+[[volume-tiering-policies]]
 === Richtlinien für die Datenträgereinteilung
 
 Wenn Sie die Volumes auswählen, die Sie in Ebenen aufteilen möchten, wählen Sie eine _Volume-Tiering-Richtlinie_ aus, die auf jedes Volume angewendet werden soll.  Eine Tiering-Richtlinie bestimmt, wann oder ob die Benutzerdatenblöcke eines Volumes in die Cloud verschoben werden.

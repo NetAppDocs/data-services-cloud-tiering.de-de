@@ -18,6 +18,7 @@ NetApp Cloud Tiering unterstützt mehrere S3-Speicherklassen und die meisten Reg
 
 
 
+[[supported-s3-storage-classes]]
 == Unterstützte S3-Speicherklassen
 
 Wenn Sie die Datenschichtung von Ihren lokalen ONTAP -Systemen zu AWS einrichten, verwendet Cloud Tiering automatisch die Speicherklasse _Standard_ für Ihre inaktiven Daten.  Cloud Tiering kann eine Lebenszyklusregel anwenden, sodass die Daten nach einer bestimmten Anzahl von Tagen von der _Standard_-Speicherklasse in eine andere Speicherklasse wechseln.  Sie können aus folgenden Speicherklassen wählen:
@@ -36,12 +37,14 @@ https://aws.amazon.com/s3/storage-classes/["Erfahren Sie mehr über S3-Speicherk
 
 
 
+[[supported-aws-regions]]
 == Unterstützte AWS-Regionen
 
 Cloud Tiering unterstützt die folgenden AWS-Regionen.
 
 
 
+[[asia-pacific]]
 === Asien-Pazifik
 
 * Mumbai
@@ -53,6 +56,7 @@ Cloud Tiering unterstützt die folgenden AWS-Regionen.
 
 
 
+[[europe]]
 === Europa
 
 * Frankfurt
@@ -64,6 +68,7 @@ Cloud Tiering unterstützt die folgenden AWS-Regionen.
 
 
 
+[[north-america]]
 === Nordamerika
 
 * Kanada, Zentral
@@ -75,6 +80,7 @@ Cloud Tiering unterstützt die folgenden AWS-Regionen.
 
 
 
+[[south-america]]
 === Südamerika
 
 * São Paulo

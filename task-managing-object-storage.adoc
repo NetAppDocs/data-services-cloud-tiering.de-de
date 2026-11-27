@@ -18,6 +18,7 @@ Nachdem Sie Ihre lokalen ONTAP Cluster so konfiguriert haben, dass Daten in eine
 
 
 
+[[view-object-stores-configured-for-a-cluster]]
 == Anzeigen von für einen Cluster konfigurierten Objektspeichern
 
 Sie können alle Objektspeicher anzeigen, die für jeden Cluster konfiguriert wurden, und an welche Aggregate sie angeschlossen sind.
@@ -35,6 +36,8 @@ image:screenshot_tiering_object_store_view.png["Ein Screenshot, der die Objektsp
 
 
 
+[[add-a-new-object-store]]
+[[adding-a-new-object-store]]
 == Einen neuen Objektspeicher hinzufügen
 
 Sie können einen neuen Objektspeicher für Aggregate in Ihrem Cluster hinzufügen.  Nachdem Sie es erstellt haben, können Sie es an ein Aggregat anhängen.
@@ -87,6 +90,8 @@ Jetzt können Sie den Objektspeicher an ein Aggregat in Ihrem Cluster anhängen.
 
 
 
+[[attach-a-second-object-store-to-an-aggregate-for-mirroring]]
+[[attaching-a-second-object-store-to-an-aggregate-for-mirroring]]
 == Einen zweiten Objektspeicher zur Spiegelung an ein Aggregat anhängen
 
 Sie können einem Aggregat einen zweiten Objektspeicher hinzufügen, um einen FabricPool -Spiegel zu erstellen und Daten synchron auf zwei Objektspeicher zu verteilen.  Sie müssen bereits einen Objektspeicher an das Aggregat angehängt haben. https://docs.netapp.com/us-en/ontap/fabricpool/create-mirror-task.html["Erfahren Sie mehr über FabricPool -Spiegel"^] .
@@ -114,6 +119,8 @@ Während die beiden Objektspeicher synchronisiert werden, wird der Spiegelstatus
 
 
 
+[[swap-the-primary-and-mirror-object-store]]
+[[swapping-the-primary-and-mirror-object-store]]
 == Tauschen Sie den primären und den gespiegelten Objektspeicher aus
 
 Sie können den primären und den gespiegelten Objektspeicher gegen ein Aggregat austauschen.  Der Objektspeicherspiegel wird zum Primärspeicher und der ursprüngliche Primärspeicher wird zum Spiegelspeicher.
@@ -132,6 +139,8 @@ image:screenshot_tiering_mirror_swap.png["Ein Screenshot, der die Option „Ziel
 
 
 
+[[remove-a-mirror-object-store-from-an-aggregate]]
+[[removing-a-mirror-object-store-from-an-aggregate]]
 == Entfernen eines gespiegelten Objektspeichers aus einem Aggregat
 
 Sie können einen FabricPool Spiegel entfernen, wenn Sie keine Replikation mehr in einen zusätzlichen Objektspeicher benötigen.
@@ -154,6 +163,7 @@ NOTE: Wenn Sie den gespiegelten Objektspeicher aus einer MetroCluster -Konfigura
 
 
 
+[[migrate-your-tiered-data-to-a-different-cloud-provider]]
 == Migrieren Sie Ihre mehrstufigen Daten zu einem anderen Cloud-Anbieter
 
 Mit Cloud Tiering können Sie Ihre mehrstufigen Daten problemlos zu einem anderen Cloud-Anbieter migrieren.  Wenn Sie beispielsweise von Amazon S3 zu Azure Blob wechseln möchten, können Sie die oben aufgeführten Schritte in dieser Reihenfolge ausführen:

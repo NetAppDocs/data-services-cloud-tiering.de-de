@@ -18,6 +18,7 @@ Geben Sie Speicherplatz auf Ihren lokalen ONTAP Clustern frei, indem Sie inaktiv
 
 
 
+[[quick-start]]
 == Schnellstart
 
 Beginnen Sie schnell, indem Sie diese Schritte befolgen, oder scrollen Sie nach unten zu den restlichen Abschnitten, um alle Einzelheiten zu erfahren.
@@ -47,6 +48,7 @@ Nach Ablauf Ihrer kostenlosen Testversion bezahlen Sie für Cloud Tiering über 
 
 
 
+[[requirements]]
 == Anforderungen
 
 Überprüfen Sie die Unterstützung für Ihren ONTAP Cluster, richten Sie Ihr Netzwerk ein und bereiten Sie Ihren Objektspeicher vor.
@@ -60,6 +62,8 @@ NOTE: Die Kommunikation zwischen dem Konsolenagenten und dem Blob-Speicher dient
 
 
 
+[[prepare-your-ontap-clusters]]
+[[preparing-your-ontap-clusters]]
 === Bereiten Sie Ihre ONTAP -Cluster vor
 
 Ihre ONTAP -Cluster müssen beim Tiering von Daten in Azure Blob Storage die folgenden Anforderungen erfüllen.
@@ -102,6 +106,7 @@ NOTE: Cloud Tiering unterstützt FlexGroup -Volumes ab ONTAP 9.5.  Die Einrichtu
 
 
 
+[[discover-an-ontap-cluster]]
 === Entdecken Sie einen ONTAP -Cluster
 
 Sie müssen der NetApp Console ein lokales ONTAP -System hinzufügen, bevor Sie mit dem Tiering kalter Daten beginnen können.
@@ -110,6 +115,7 @@ https://docs.netapp.com/us-en/bluexp-ontap-onprem/task-discovering-ontap.html["E
 
 
 
+[[create-or-switch-agents]]
 === Agenten erstellen oder wechseln
 
 Zum Verteilen der Daten in die Cloud ist ein Agent erforderlich.  Beim Tiering von Daten in Azure Blob Storage können Sie einen Agenten verwenden, der sich in einem Azure VNet oder an Ihrem Standort befindet.  Sie müssen entweder einen neuen Agenten erstellen und sicherstellen, dass sich der aktuell ausgewählte Agent in Azure oder vor Ort befindet.
@@ -121,6 +127,7 @@ Zum Verteilen der Daten in die Cloud ist ein Agent erforderlich.  Beim Tiering v
 
 
 
+[[verify-that-you-have-the-necessary-agent-permissions]]
 === Stellen Sie sicher, dass Sie über die erforderlichen Agentenberechtigungen verfügen
 
 Wenn Sie den Konsolenagenten mit Version 3.9.25 oder höher erstellt haben, sind Sie fertig. Die benutzerdefinierte Rolle, die die Berechtigungen bereitstellt, die ein Agent zum Verwalten von Ressourcen und Prozessen in Ihrem Azure-Netzwerk benötigt, wird standardmäßig eingerichtet. Siehe die https://docs.netapp.com/us-en/console-setup-admin/reference-permissions-azure.html["erforderliche benutzerdefinierte Rollenberechtigungen"^] und die https://docs.netapp.com/us-en/console-setup-admin/reference-permissions-azure.html#tiering["Für Cloud Tiering sind bestimmte Berechtigungen erforderlich"^] .
@@ -129,6 +136,7 @@ Wenn Sie den Agenten mit einer früheren Version erstellt haben, müssen Sie die
 
 
 
+[[prepare-networking-for-the-console-agent]]
 === Vorbereiten des Netzwerks für den Konsolenagenten
 
 Stellen Sie sicher, dass der Konsolenagent über die erforderlichen Netzwerkverbindungen verfügt.  Der Agent kann vor Ort oder in Azure installiert werden.
@@ -148,6 +156,7 @@ Ein VNet-Dienstendpunkt zum Azure-Speicher wird empfohlen, wenn Sie über eine E
 
 
 
+[[prepare-azure-blob-storage]]
 === Vorbereiten des Azure Blob-Speichers
 
 Wenn Sie das Tiering einrichten, müssen Sie die Ressourcengruppe identifizieren, die Sie verwenden möchten, sowie das Speicherkonto und den Azure-Container, die zur Ressourcengruppe gehören.  Ein Speicherkonto ermöglicht Cloud Tiering die Authentifizierung und den Zugriff auf den für das Data Tiering verwendeten Blob-Container.
@@ -161,6 +170,7 @@ NOTE: Wenn Sie Cloud Tiering so konfigurieren möchten, dass eine kostengünstig
 
 
 
+[[tier-inactive-data-from-your-first-cluster-to-azure-blob-storage]]
 == Tiering inaktiver Daten aus Ihrem ersten Cluster in Azure Blob Storage
 
 Nachdem Sie Ihre Azure-Umgebung vorbereitet haben, beginnen Sie mit dem Tiering inaktiver Daten aus Ihrem ersten Cluster.
